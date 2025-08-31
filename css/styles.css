@@ -1,0 +1,40 @@
+/** Loading Fonts and Icons */
+@font-face {
+  font-family: 'bootstrap-icons';
+  src: url('../webfonts/bootstrap-icons.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../webfonts/Playfair_Display/static/PlayfairDisplay-Regular.ttf')
+    format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../webfonts/Playfair_Display/static/PlayfairDisplay-Italic.ttf')
+    format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('../webfonts/Playfair_Display/static/PlayfairDisplay-Bold.ttf')
+    format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  /* font family */
+  --primary-font: 'Pacifico';
+  --secondary-font: 'Poppins';
+  /* colors */
+  --primary-btn: #6366f1;
+  --secondary-color: #3b82f6;
+  --teritary-color: #f59e0b;
+  --white: #ffffff;
+}
